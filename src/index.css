@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@600;700&family=Epilogue:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&family=Unbounded:wght@600;800;900&display=swap');
+
+:root {
+  --paper: #f6efd9;
+  --sheet: #fff9df;
+  --ink: #20233a;
+  --muted: #5f6473;
+  --tomato: #e75d43;
+  --cobalt: #2775bd;
+  --gold: #f2ba3d;
+  --mint: #69c2a3;
+  --lavender: #b78be4;
+  --display: 'Unbounded', ui-sans-serif, system-ui, sans-serif;
+  --kids-display: 'DynaPuff', 'Comic Sans MS', ui-rounded, system-ui, sans-serif;
+  --body: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--body);
+  font-size: 16px;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body.kids-mode-body {
+  background: #f3f3f3;
+}
+
+button,
+a,
+select,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--paper);
+  background: var(--tomato);
+}
